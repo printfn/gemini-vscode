@@ -40,6 +40,8 @@ class GeminiDocumentSymbolProvider {
 
       const headingLevel = match[1].length; // 1..3
       const headingName = match[2].trim();
+      const headingHashes = match[1];
+      const displayName = `${headingHashes} ${headingName}`;
 
       // Close any open headings at this level or deeper
       while (headingStack.length >= headingLevel) {
@@ -63,7 +65,7 @@ class GeminiDocumentSymbolProvider {
       );
 
       const symbol = new vscode.DocumentSymbol(
-        headingName,
+        displayName,
         "",
         vscode.SymbolKind.String,
         new vscode.Range(startPosition, lineEndPosition),
