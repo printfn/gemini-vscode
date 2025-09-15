@@ -10,9 +10,6 @@
     },
     "homepage": "https://github.com/printfn/gemini-vscode",
     "main": "./extension.js",
-    "activationEvents": [
-        "onLanguage:gemini"
-    ],
     "engines": {
         "vscode": "^1.82.2"
     },
