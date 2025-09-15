@@ -1,8 +1,6 @@
-"use strict";
+import * as vscode from "vscode";
 
-const vscode = require("vscode");
-
-function activate(context) {
+export function activate(context) {
   const provider = new GeminiDocumentSymbolProvider();
   const disposable = vscode.languages.registerDocumentSymbolProvider(
     [
@@ -16,7 +14,7 @@ function activate(context) {
   console.log("Gemini extension activated: DocumentSymbolProvider registered");
 }
 
-function deactivate() {}
+export function deactivate() {}
 
 class GeminiDocumentSymbolProvider {
   provideDocumentSymbols(document) {
@@ -97,5 +95,3 @@ class GeminiDocumentSymbolProvider {
     return symbols;
   }
 }
-
-module.exports = { activate, deactivate };

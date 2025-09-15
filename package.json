@@ -9,6 +9,7 @@
         "url": "https://github.com/printfn/gemini-vscode"
     },
     "homepage": "https://github.com/printfn/gemini-vscode",
+    "type": "module",
     "main": "./extension.js",
     "engines": {
         "vscode": "^1.82.2"
